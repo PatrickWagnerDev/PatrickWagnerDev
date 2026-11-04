@@ -22,7 +22,7 @@ I enjoy solving problems, staying persistent when things get challenging, and le
 ## Skills & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,angular" alt="HTML, CSS, JavaScript, TypeScript and Angular" />
+  <img src="https://skillicons.dev/icons?i=html,css,scss,js,ts,angular" alt="HTML, CSS, SCSS, JavaScript, TypeScript and Angular" />
 </p>
 
 - Building responsive and accessible websites
