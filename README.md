@@ -61,8 +61,12 @@ I'm focused on learning right now, but I'm open to future opportunities and conn
   <a href="mailto:patrickwagner2607@gmail.com">
     <img src="https://img.shields.io/badge/Email-D4AF37?style=for-the-badge&logo=gmail&logoColor=181717" alt="Email Patrick" />
   </a>
-  <img src="https://img.shields.io/badge/LinkedIn-30363D?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn Patrick" />
-  <img src="https://img.shields.io/badge/Portfolio-30363D?style=for-the-badge&logo=googlechrome&logoColor=D4AF37" alt="Portfolio Patrick" />
+  <a href="https://www.linkedin.com/in/patrickwagnerdev/">
+    <img src="https://img.shields.io/badge/LinkedIn-D4AF37?style=for-the-badge&logo=linkedin&logoColor=D4AF37" alt="LinkedIn Patrick" />
+  </a>
+  <a href="https://patrickwagnerdev.de/">  
+    <img src="https://img.shields.io/badge/Portfolio-D4AF37?style=for-the-badge&logo=googlechrome&logoColor=D4AF37" alt="Portfolio Patrick" />
+  </a>  
 </p>
 
 ---
